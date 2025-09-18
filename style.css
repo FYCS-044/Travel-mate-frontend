@@ -1,0 +1,218 @@
+.hero {
+  background-image: url('images/hero.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 100px 20px;
+  color: white;
+  text-align: center;
+}
+
+.hero .content {
+  background-color: rgba(0, 0, 0, 0.5);
+  display: inline-block;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.btn {
+  background-color: #00b4d8;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.btn:hover {
+  background-color: #0096c7;
+}
+.packages {
+  padding: 40px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.packages h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.package-card {
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.package-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.package-card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.package-card p {
+  font-size: 16px;
+margin-bottom: 15px;
+}
+.booking {
+  padding: 40px;
+  background-color: #f0f8ff;
+  text-align: center;
+}
+
+.booking h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.booking-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.booking-form input,
+.booking-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.booking-form button {
+  background-color: #00b4d8;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+ font-size: 18px;
+  cursor: pointer;
+}
+
+.booking-form button:hover {
+  background-color: #0096c7;
+}
+ .about, .story, .team, .why-us {
+  padding: 40px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.about h2, .story h3, .team h3, .why-us h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #0077b6;
+}
+
+.about p, .story p, .team p, .why-us ul {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.team-member {
+  margin-top: 20px;
+}
+
+.team-member img {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.team-member h4 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.why-us ul {
+  list-style: none;
+  padding: 0;
+}
+
+.why-us li {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+</body>
+</html>
+text-align: center;
+  background-color: #f0f8ff;
+}
+
+.gallery h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #0077b6;
+}
+
+.gallery-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery-images img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.gallery-images img:hover {
+  transform: scale(1.05);
+}
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: hsl(0, 0%, 96%);
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #594da6;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  padding: 10px;
+  width: 250px;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+
